@@ -1,0 +1,28 @@
+@import url('https://googleapis.com');
+
+@import "tailwindcss";
+
+@theme {
+  --color-alabaster: #F7F5F0;
+  --color-cream: #FFFFFF;
+  --color-taupe: #E5DFD3;
+  --color-emerald-imperial: #0F3D3E;
+  --color-emerald-hover: #0B2E2F;
+  --color-brass: #C5A059;
+  --color-espresso: #1C1917;
+  --color-stone: #78716C;
+  --color-income: #15803D;
+  --color-expense: #B91C1C;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-alabaster);
+  color: var(--color-espresso);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
